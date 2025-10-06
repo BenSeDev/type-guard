@@ -1,0 +1,53 @@
+{
+    "name": "bensedev/type-guard",
+    "description": "Type-safe value validation and coercion for PHP with PHPStan support",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "php",
+        "type",
+        "validation",
+        "guard",
+        "ensure",
+        "type-safety",
+        "phpstan"
+    ],
+    "authors": [
+        {
+            "name": "bensedev",
+            "email": "ben.serlippens@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Bensedev\\TypeGuard\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Bensedev\\TypeGuard\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.0",
+        "nunomaduro/collision": "^v8.1.1",
+        "pestphp/pest": "^v3.0.0",
+        "phpunit/phpunit": "^11.0.0",
+        "phpstan/phpstan": "^2.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "analyse": "vendor/bin/phpstan analyse --error-format=table",
+        "format": "vendor/bin/pint"
+    }
+}
